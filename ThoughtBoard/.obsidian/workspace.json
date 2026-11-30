@@ -13,22 +13,22 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Core Concepts.md",
+                "file": "The Game.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Core Concepts"
+              "title": "The Game"
             }
           }
         ]
       },
       {
-        "id": "36a1d5656d7a5125",
+        "id": "96babe66ca796b2c",
         "type": "tabs",
         "children": [
           {
-            "id": "7f5a12eeb20d6e69",
+            "id": "30fda35668078710",
             "type": "leaf",
             "state": {
               "type": "graph",
@@ -115,6 +115,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "The Game.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -133,6 +134,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "The Game.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -175,6 +177,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "The Game.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -201,9 +204,13 @@
       "bases:Create new base": false
     }
   },
-  "active": "7f5a12eeb20d6e69",
+  "active": "d800f264a92b9bfe",
   "lastOpenFiles": [
     "Core Concepts.md",
+    "Untitled 1.md",
+    "Future notes.md",
+    "Untitled.md",
+    "mth.md",
     "The Game.md",
     "Welcome.md",
     "create a link.md"
