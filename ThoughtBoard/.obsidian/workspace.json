@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Folder Example/File 3.md",
+                "file": "Folder Example/Folder Example.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "File 3"
+              "title": "Folder Example"
             }
           }
         ],
@@ -130,7 +130,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Folder Example/File 3.md",
+                "file": "Folder Example/Folder Example.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -149,7 +149,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Folder Example/File 3.md",
+                "file": "Folder Example/Folder Example.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -192,7 +192,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Folder Example/File 3.md",
+                "file": "Folder Example/Folder Example.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -222,10 +222,11 @@
   },
   "active": "af8d73389a193b73",
   "lastOpenFiles": [
-    "Folder Example/File 2.md",
-    "Folder Example/File 3.md",
-    "Folder Example/File 1.md",
     "How to use Obsidian.md",
+    "Folder Example/Folder Example.md",
+    "Folder Example/File 3.md",
+    "Folder Example/File 2.md",
+    "Folder Example/File 1.md",
     "Folder Example",
     "Core Concepts.md",
     "The Game.md",
