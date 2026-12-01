@@ -71,7 +71,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#example",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -95,8 +95,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -209,14 +208,14 @@
   "active": "8c4155e764f0cea7",
   "lastOpenFiles": [
     "How to use Obsidian.md",
+    "Folder Example/Folder Example.md",
+    "Folder Example/File 3.md",
+    "The Game.md",
     "Untitled.md",
     "Core Concepts.md",
     "Folder Example/File 1.md",
-    "Folder Example/Folder Example.md",
-    "Folder Example/File 3.md",
     "Folder Example/File 2.md",
     "Folder Example",
-    "The Game.md",
     "Folder Test/Untitled.base",
     "Folder Test/Untitled.canvas",
     "Folder Test/FolderFile.md",
