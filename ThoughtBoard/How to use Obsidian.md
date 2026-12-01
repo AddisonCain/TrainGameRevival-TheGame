@@ -28,7 +28,7 @@ You can also find a lot of this stuff by doing Ctrl + P and searching it up
 - [x] Creating checklists
 
 > Or block quotes
-> Such as this
+> Such as this 
 
 ~~Strikethrough is written like on discord~~ with double tildas \~\~Such as \~\~
 # Graph
@@ -37,5 +37,7 @@ Ctrl + G to change current tab to graph view
 
 To create a link to another page, such as [[The Game]] or [[Folder Example]], do double brackets and put the name of the note within it.
 
-Download the Git community plugin, set automatic commit and pulling to 1 minute
-I also recommend downloading Iconize 
+# Other
+
+Download the Git community plugin, set automatic commit and pulling to 1 minute. We should avoid working on the same file at the same time because of how merging works (Ask me about it specifically)
+I also recommend downloading Iconize as it will let us set icons for notes on the file viewer (the left column)
