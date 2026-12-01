@@ -27,23 +27,23 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Folder Example/Folder Example.md",
-                "mode": "source",
+                "file": "How to use Obsidian.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Folder Example"
+              "title": "How to use Obsidian"
             }
           }
         ],
         "currentTab": 1
       },
       {
-        "id": "96babe66ca796b2c",
+        "id": "e667e0001744348a",
         "type": "tabs",
         "children": [
           {
-            "id": "30fda35668078710",
+            "id": "4cea4a1fbba4729c",
             "type": "leaf",
             "state": {
               "type": "graph",
@@ -86,7 +86,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#example",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -130,7 +130,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Folder Example/Folder Example.md",
+                "file": "How to use Obsidian.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -149,7 +149,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Folder Example/Folder Example.md",
+                "file": "How to use Obsidian.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -192,7 +192,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Folder Example/Folder Example.md",
+                "file": "How to use Obsidian.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -223,10 +223,10 @@
   "active": "af8d73389a193b73",
   "lastOpenFiles": [
     "How to use Obsidian.md",
+    "Folder Example/File 1.md",
     "Folder Example/Folder Example.md",
     "Folder Example/File 3.md",
     "Folder Example/File 2.md",
-    "Folder Example/File 1.md",
     "Folder Example",
     "Core Concepts.md",
     "The Game.md",
