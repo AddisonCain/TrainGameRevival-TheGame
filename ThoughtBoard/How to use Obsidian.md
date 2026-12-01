@@ -1,5 +1,5 @@
 # Basics
-helloooo
+Testing this update
 Folders and Notes can be created on the left tab
 - Internally, all notes are .md (markdown) files, I recommend reading at least a little bit on how md formatting works, I've written a few examples below but this is no where near an exhaustive list, you can even do things like add images, either web or a local file.
 
